@@ -25,10 +25,15 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/roshanr14/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/roshanr14/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Enumeration
 |  |
 | ------- |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/roshanr14/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
