@@ -18,4 +18,5 @@
 | [0125-valid-palindrome](https://github.com/roshanr14/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/roshanr14/leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/roshanr14/leetcode/tree/master/0709-to-lower-case) |
+| [2129-capitalize-the-title](https://github.com/roshanr14/leetcode/tree/master/2129-capitalize-the-title) |
 <!---LeetCode Topics End-->
