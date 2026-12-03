@@ -6,6 +6,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/roshanr14/leetcode/tree/master/0009-palindrome-number) |
 | [2235-add-two-integers](https://github.com/roshanr14/leetcode/tree/master/2235-add-two-integers) |
+| [2806-account-balance-after-rounded-purchase](https://github.com/roshanr14/leetcode/tree/master/2806-account-balance-after-rounded-purchase) |
 ## Two Pointers
 |  |
 | ------- |
