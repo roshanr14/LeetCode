@@ -21,6 +21,7 @@
 | [0344-reverse-string](https://github.com/roshanr14/leetcode/tree/master/0344-reverse-string) |
 | [0520-detect-capital](https://github.com/roshanr14/leetcode/tree/master/0520-detect-capital) |
 | [0709-to-lower-case](https://github.com/roshanr14/leetcode/tree/master/0709-to-lower-case) |
+| [1556-thousand-separator](https://github.com/roshanr14/leetcode/tree/master/1556-thousand-separator) |
 | [2129-capitalize-the-title](https://github.com/roshanr14/leetcode/tree/master/2129-capitalize-the-title) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/roshanr14/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/roshanr14/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
