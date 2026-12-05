@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/roshanr14/leetcode/tree/master/0009-palindrome-number) |
+| [0231-power-of-two](https://github.com/roshanr14/leetcode/tree/master/0231-power-of-two) |
 | [2235-add-two-integers](https://github.com/roshanr14/leetcode/tree/master/2235-add-two-integers) |
 | [2806-account-balance-after-rounded-purchase](https://github.com/roshanr14/leetcode/tree/master/2806-account-balance-after-rounded-purchase) |
 ## Two Pointers
@@ -37,4 +38,12 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/roshanr14/leetcode/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/roshanr14/leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
