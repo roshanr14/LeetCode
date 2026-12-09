@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/roshanr14/leetcode/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/roshanr14/leetcode/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/roshanr14/leetcode/tree/master/0231-power-of-two) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/roshanr14/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/roshanr14/leetcode/tree/master/2235-add-two-integers) |
@@ -52,4 +53,12 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/roshanr14/leetcode/tree/master/0231-power-of-two) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/roshanr14/leetcode/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/roshanr14/leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
