@@ -45,6 +45,7 @@
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
 | [0136-single-number](https://github.com/roshanr14/leetcode/tree/master/0136-single-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/roshanr14/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1672-richest-customer-wealth](https://github.com/roshanr14/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -63,4 +64,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/roshanr14/leetcode/tree/master/0069-sqrtx) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/roshanr14/leetcode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
