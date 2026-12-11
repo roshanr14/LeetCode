@@ -17,6 +17,7 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/roshanr14/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/roshanr14/leetcode/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
 | ------- |
@@ -34,6 +35,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/roshanr14/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/roshanr14/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Enumeration
@@ -48,6 +50,7 @@
 | [0035-search-insert-position](https://github.com/roshanr14/leetcode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/roshanr14/leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/roshanr14/leetcode/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/roshanr14/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/roshanr14/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -69,6 +72,7 @@
 | [0035-search-insert-position](https://github.com/roshanr14/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/roshanr14/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/roshanr14/leetcode/tree/master/0704-binary-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/roshanr14/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
@@ -83,5 +87,6 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/roshanr14/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 <!---LeetCode Topics End-->
