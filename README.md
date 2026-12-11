@@ -7,6 +7,7 @@
 | [0009-palindrome-number](https://github.com/roshanr14/leetcode/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/roshanr14/leetcode/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/roshanr14/leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/roshanr14/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/roshanr14/leetcode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/roshanr14/leetcode/tree/master/2469-convert-the-temperature) |
@@ -32,6 +33,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/roshanr14/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/roshanr14/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Enumeration
@@ -45,6 +47,7 @@
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/roshanr14/leetcode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/roshanr14/leetcode/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/roshanr14/leetcode/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/roshanr14/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/roshanr14/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -53,6 +56,7 @@
 | ------- |
 | [0136-single-number](https://github.com/roshanr14/leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/roshanr14/leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [3827-count-monobit-integers](https://github.com/roshanr14/leetcode/tree/master/3827-count-monobit-integers) |
 ## Recursion
 |  |
@@ -63,6 +67,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/roshanr14/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/roshanr14/leetcode/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/roshanr14/leetcode/tree/master/0704-binary-search) |
 ## Newton's Method
 |  |
@@ -72,4 +77,8 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/roshanr14/leetcode/tree/master/1672-richest-customer-wealth) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
