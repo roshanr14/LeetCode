@@ -36,6 +36,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/roshanr14/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/roshanr14/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
@@ -51,6 +52,7 @@
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/roshanr14/leetcode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/roshanr14/leetcode/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/roshanr14/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/roshanr14/leetcode/tree/master/0704-binary-search) |
@@ -90,6 +92,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/roshanr14/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/roshanr14/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
