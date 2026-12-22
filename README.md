@@ -54,6 +54,7 @@
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/roshanr14/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/roshanr14/leetcode/tree/master/0035-search-insert-position) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/roshanr14/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/roshanr14/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/roshanr14/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
@@ -103,6 +104,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/roshanr14/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/roshanr14/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
