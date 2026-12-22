@@ -17,6 +17,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/roshanr14/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/roshanr14/leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/roshanr14/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/roshanr14/leetcode/tree/master/0344-reverse-string) |
@@ -51,6 +52,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/roshanr14/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/roshanr14/leetcode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/roshanr14/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/roshanr14/leetcode/tree/master/0217-contains-duplicate) |
