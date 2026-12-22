@@ -22,6 +22,7 @@
 | [0283-move-zeroes](https://github.com/roshanr14/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/roshanr14/leetcode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0977-squares-of-a-sorted-array](https://github.com/roshanr14/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/roshanr14/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/roshanr14/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/roshanr14/leetcode/tree/master/0704-binary-search) |
+| [0977-squares-of-a-sorted-array](https://github.com/roshanr14/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/roshanr14/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/roshanr14/leetcode/tree/master/1672-richest-customer-wealth) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/roshanr14/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -106,6 +108,7 @@
 | [0217-contains-duplicate](https://github.com/roshanr14/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0977-squares-of-a-sorted-array](https://github.com/roshanr14/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/roshanr14/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Dynamic Programming
 |  |
