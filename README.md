@@ -31,6 +31,7 @@
 | [0125-valid-palindrome](https://github.com/roshanr14/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/roshanr14/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/roshanr14/leetcode/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/roshanr14/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0520-detect-capital](https://github.com/roshanr14/leetcode/tree/master/0520-detect-capital) |
 | [0709-to-lower-case](https://github.com/roshanr14/leetcode/tree/master/0709-to-lower-case) |
 | [1556-thousand-separator](https://github.com/roshanr14/leetcode/tree/master/1556-thousand-separator) |
@@ -46,6 +47,7 @@
 | [0242-valid-anagram](https://github.com/roshanr14/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0387-first-unique-character-in-a-string](https://github.com/roshanr14/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/roshanr14/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/roshanr14/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/roshanr14/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
@@ -132,8 +134,13 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/roshanr14/leetcode/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/roshanr14/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/roshanr14/leetcode/tree/master/0169-majority-element) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/roshanr14/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
