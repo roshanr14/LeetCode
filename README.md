@@ -29,6 +29,7 @@
 | ------- |
 | [0058-length-of-last-word](https://github.com/roshanr14/leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/roshanr14/leetcode/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/roshanr14/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/roshanr14/leetcode/tree/master/0344-reverse-string) |
 | [0520-detect-capital](https://github.com/roshanr14/leetcode/tree/master/0520-detect-capital) |
 | [0709-to-lower-case](https://github.com/roshanr14/leetcode/tree/master/0709-to-lower-case) |
@@ -42,6 +43,7 @@
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/roshanr14/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/roshanr14/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/roshanr14/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/roshanr14/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -108,6 +110,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/roshanr14/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/roshanr14/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/roshanr14/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/roshanr14/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/roshanr14/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/roshanr14/leetcode/tree/master/0977-squares-of-a-sorted-array) |
