@@ -28,6 +28,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/roshanr14/leetcode/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/roshanr14/leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/roshanr14/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/roshanr14/leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -62,6 +63,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/roshanr14/leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/roshanr14/leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/roshanr14/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/roshanr14/leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/roshanr14/leetcode/tree/master/0035-search-insert-position) |
@@ -145,4 +147,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/roshanr14/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/roshanr14/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
